@@ -16,7 +16,7 @@ def normalize(text: str) -> str:
     return text.lower()
 
 st.set_page_config(page_title="IMDb Sentiment Classifier", page_icon=None)
-st.title("IMDb Sentiment Classifier (Lightweight)")
+st.title("IMDb Sentiment Classifier")
 st.write("Enter a movie review and get a Positive/Negative prediction.")
 
 model = load_model()
